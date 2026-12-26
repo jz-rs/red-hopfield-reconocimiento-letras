@@ -2,6 +2,8 @@
 
 Red neuronal de Hopfield discreta, hecha desde cero en Python, que reconoce letras dibujadas en una grilla de 10×10 píxeles en blanco y negro, incluso cuando la imagen llega con ruido. La desarrollamos con **Juana Ruiz Luque**.
 
+**Año:** 2025
+
 ## Qué hace
 
 - Entrena la red con un conjunto de letras (A, O, L, E, I, H, T, Z) y genera la matriz de pesos.
